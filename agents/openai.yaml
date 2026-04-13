@@ -1,0 +1,7 @@
+interface:
+  display_name: "科技热点新闻监测"
+  short_description: "监测科技热点并用选题委员会判断流量价值"
+  default_prompt: "Use $tech-news-watch to review the last 12 hours of major global and China tech news, key public-figure updates, and recommend Chinese publication topics."
+
+policy:
+  allow_implicit_invocation: true
